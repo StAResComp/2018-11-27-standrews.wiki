@@ -95,3 +95,39 @@
 - good instructor
 - Excellent instructors and resources. Really helped me understand Python and how to use it with `bash`
 - Helpers very attentive and knowledgeable.
+
+# Git Lesson, Day 2 (am)
+
+## Red notes
+- Stopping the lecture while half of the class is stuck and being
+  helped seems reasonable
+- Don't talk over people getting help! It is annoying - one whole
+  lesson was just a rabble. Stick to the schedule. Pace better.
+  You are still doing that thing that where you spend too long on
+  the basics then pushing the end. 
+- It was a bit confusing what was happening when you explained making
+  changes in a collaboration at the same time
+- Once you lost track (happens if wifi is not working fast) it's easy to
+  get lost. Slow down a bit!! 
+- More help and go slower for the collaboration part
+- Would be useful to have a demonstration of how this would
+  work on other file types (pdf etc)
+- Pace was a bit fast
+- Collab work was... eh... uncollaborative
+- I have no complaints about this session. It was very helpful
+- Nothing
+- None
+
+## Green notes
+
+- Very well explained. Both instructors (and all the helpers) were excellent
+- Git seems very useful, it was a great idea to show it
+- Exercises and moments to practice on our own
+- Good explanation of Git, good pace. I will probably start using it
+- Very easy to follow (Alex has a great accent that is interesting to listen to!
+  Michaels' section was really well explained!) 
+- Nice tutorial - Alexander is great
+- Michael is a very good teacher
+- Git was pretty easy to follow
+- This was very helpful, thank you =)
+- Useful stuff
