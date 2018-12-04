@@ -1,3 +1,74 @@
+# Shell Lesson, Day 1 a.m.
+
+## Red notes
+- Some connections seemed a bit esoteric to me - lost you after a few times. Would be nice to discuss the aim of each command in more detail/context.
+- First half of morning was quite basic and went slowly (but I do have a bit of prior experience).
+- I hoped to learn more about shell scripts but the workshop spent too much time on basics and less time on the topic I'm interested in.
+- I thought the first section was too slow. I already know all of this. Maybe it could have been a prerequisite to learn the basic commands?
+- 
+  - Way too much on the very basics (e.g. folder structure lesson was unnecessary) and not enough actually on the things which (for me) were new (I realise there may be no way around this).
+  - Difficult to hear main presenter while there are a group of helpers at the next table. Make sure microphone is loud enough & presenter speaks slowly enough.
+- Rushed through more complicated parts
+- No biscuits at morning coffee?
+- If you click in to nano while I am still typing the previous bit I don't know what to type any more as it is no longer on screen. And I am lost!
+- I wish we would have spent less time on introduction and the basic shell commands
+- Ran out of time to cover important segments
+- Maybe too fast in some parts
+- Clearer explanations needed i.e. giving sense a coherent idea is being presented. Linking ideas, etc.
+- Disorganised/discordant
+  - Should have taught tab and up earlier and not twice by two separate people
+  - Also - don't ask if we are fine AND use sticky notes - it wastes time
+- Went through "loops" a little too fast
+- A lot of the commands weren't explained as much as they should. Therefore, I got lost quite a few times.
+-
+  - A shame there wasn't much time for loops and shell scripts
+  - My back was facing the screen...
+- It could have been a bit faster in the initial basic commands
+- Too much time spent on the very basic stuff - too many examples etc.
+- 'Scripts' part ran through too fast → unable to keep up with commands & unable to see contents of middle.sh once nano closed.
+- Most of the presentation was way too rushed for beginners. Maybe removing the name presentation of the speakers and participants (which we all forgot after ~20sec) might help.
+- Unclear how far to go at start - wasn't sure if ahead or behind till coding started
+- Felt it would be useful to tell people to try examples before attending
+- Timing/rushed when it got interesting
+- Ran out of time ☹️
+- Loop
+
+## Green notes
+- All good so far. You guys are speeding up a bit at the end but all sounds good. Material (online) is amazing and easy to follow.
+- Nice coffee
+- Covered the basics clearly
+- Helpers were very quick to respond and very helpful
+- Feel I understand everything up until "Loops"
+- Learnt lots 🙂
+- Good speed and good support
+- Good storyline - link between biology/data and objectives was good!
+- Writing the code lines at the same time as the instructor. It is very well structured.
+- Later parts done very well - i.e. the less basic stuff went at a reasonable pace, but still easy to follow.
+- Clear examples of commands & interactive allows understanding - except where rushed
+  - Need to be able to see history of commands
+- The content of the presentations was very helpful
+- Enjoyed the 2nd half of the morning - pipelines & filters & scripts v. useful
+- Loops are cool. Sorting section clearly communicated
+-
+  - I really like the format, live coding helps me to see what's going on in a way that just online tutorials would not do.
+  - Lessons on pipes & filters, scripts were very helpful
+- This workshop demonstrated a lot of useful Unix shell commands
+- Good Introduction. Isla's section was very well explained.
+- Pipes, loops and shell scripts will help me SO MUCH! A revelation!
+- Great hands-on exercises. Found it much easier to learn.
+- Pipe, redirecting files, cd, ls etc.
+-
+  - The live-demo is quite helpful 🙂
+  - I now know a few more things about the shell and how to use it
+- Breaks are nice
+- Looking to examples
+- Easy to follow tutorials
+- The female speaker was extremely clear and easy to understand
+-
+  - Live notes
+  - Help always available
+- I thought that the section on scripts was really useful. It would have been good to have more time on it. Well done on your first lesson Isla 🙂
+
 # Python Lesson, Day 1 (pm)
 
 ## Red notes
